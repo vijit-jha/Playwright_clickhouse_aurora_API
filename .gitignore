@@ -1,0 +1,18 @@
+# Authentication and session state
+*auth_state*.json
+
+# Python and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+VijitTest/
+
+# Playwright/browser artifacts
+playwright-report/
+test-results/
+output/
+
+# IDE and OS files
+.vscode/
+.DS_Store
